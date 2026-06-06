@@ -1,0 +1,6 @@
+{
+  "name": "Zartashi AI",
+  "description": "Your Personal Intelligent Assistant, supporting daily productivity, custom knowledge documents, memory management, and specialized assistant modes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
